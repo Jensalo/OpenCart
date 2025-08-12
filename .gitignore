@@ -1,0 +1,255 @@
+# ===================================================================
+# .gitignore para Proyecto de Automatización Selenium + Java + Maven
+# ===================================================================
+
+# ===================================================================
+# DIRECTORIOS DE BUILD Y TARGET
+# ===================================================================
+target/
+build/
+out/
+bin/
+classes/
+
+# ===================================================================
+# ARCHIVOS COMPILADOS JAVA
+# ===================================================================
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+
+# ===================================================================
+# LOGS Y ARCHIVOS DE DEPURACIÓN
+# ===================================================================
+*.log
+*.out
+*.err
+logs/
+log/
+
+# ===================================================================
+# SERENITY BDD Y REPORTES
+# ===================================================================
+# Reportes generados por Serenity
+target/site/serenity/
+target/site/
+serenity-bdd/
+reports/
+
+# Screenshots automáticos de Serenity
+screenshots/
+*.png
+*.jpg
+*.jpeg
+*.gif
+
+# Archivos de resultados de pruebas
+TEST-*.xml
+surefire-reports/
+failsafe-reports/
+
+# ===================================================================
+# MAVEN
+# ===================================================================
+# Archivos temporales de Maven
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+mvnw
+mvnw.cmd
+
+# Dependencias locales
+dependency-reduced-pom.xml
+
+# ===================================================================
+# SELENIUM Y WEBDRIVERS
+# ===================================================================
+# Drivers descargados automáticamente por WebDriverManager
+drivers/
+webdrivers/
+*.exe
+chromedriver*
+geckodriver*
+msedgedriver*
+operadriver*
+
+# Cache de WebDriverManager
+.cache/
+webdriver/
+
+# ===================================================================
+# IDEs Y EDITORES
+# ===================================================================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea_modules/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+*.launch
+.factorypath
+
+# NetBeans
+nbproject/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# ===================================================================
+# ARCHIVOS DEL SISTEMA OPERATIVO
+# ===================================================================
+
+# Windows
+Thumbs.db
+Desktop.ini
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Linux
+*~
+.nfs*
+
+# ===================================================================
+# CONFIGURACIONES LOCALES Y SECRETOS
+# ===================================================================
+# Archivos de configuración local
+application-local.properties
+config-local.yml
+local.properties
+
+# Archivos de credenciales y secretos
+*.key
+*.pem
+*.p12
+*.jks
+secrets/
+credentials/
+
+# Variables de entorno locales
+.env
+.env.local
+.env.*.local
+
+# ===================================================================
+# ARCHIVOS TEMPORALES
+# ===================================================================
+# Archivos temporales del sistema
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Archivos de respaldo
+*.bak
+*.backup
+*.orig
+
+# ===================================================================
+# CUCUMBER Y BDD
+# ===================================================================
+# Reportes JSON de Cucumber
+cucumber-reports/
+cucumber.json
+cucumber.html
+
+# ===================================================================
+# DEPENDENCIAS Y PACKAGES
+# ===================================================================
+# Node modules (si se usa npm para herramientas adicionales)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ===================================================================
+# DOCKER (SI SE USA)
+# ===================================================================
+# Archivos de Docker
+Dockerfile.local
+docker-compose.override.yml
+.dockerignore
+
+# ===================================================================
+# ARCHIVOS DE CONFIGURACIÓN ESPECÍFICOS DEL PROYECTO
+# ===================================================================
+# Configuraciones específicas del desarrollador
+dev-config/
+personal-settings/
+
+# Archivos de base de datos de prueba
+*.db
+*.sqlite
+test-data/
+
+# ===================================================================
+# ARCHIVOS GENERADOS POR HERRAMIENTAS
+# ===================================================================
+# Archivos generados por herramientas de análisis
+.sonar/
+sonar-project.properties
+
+# Coverage reports
+coverage/
+*.lcov
+jacoco.exec
+
+# ===================================================================
+# OTROS ARCHIVOS A IGNORAR
+# ===================================================================
+# Archivos de configuración de usuario
+user.properties
+personal.config
+
+# Archivos de testing específicos
+test-output/
+allure-results/
+extent-reports/
+
+# ===================================================================
+# EXCEPCIONES (ARCHIVOS QUE SÍ DEBEN INCLUIRSE)
+# ===================================================================
+# Asegurar que estos archivos importantes NO se ignoren
+!.gitignore
+!README.md
+!pom.xml
+!src/
+!*.feature
+!serenity.properties
+
+# ===================================================================
+# COMENTARIOS ADICIONALES
+# ===================================================================
+# Este .gitignore está optimizado para proyectos de automatización
+# con Selenium WebDriver, Cucumber, Serenity BDD y Maven
+# 
+# Para agregar más exclusiones específicas del proyecto, 
+# añadirlas al final de este archivo
+# ===================================================================
